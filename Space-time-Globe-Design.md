@@ -10,7 +10,7 @@ The program is a single python 3 file with 3 classes:
 * UserInput
 
 ## LorentzGraph
-This class is responsible for transforming and drawing the coordinate system, events etc. It uses matplotlib for plotting and for animation. Animation is only used for easing between reference frames.
+This class is responsible for transforming and drawing the coordinate system, events etc. It uses _matplotlib_ for plotting and for animation. Animation is only used for 'easing' between reference frames.
 
 A few key remarks:
 * **lorentz()** is the Lorentz transformation function.
