@@ -14,3 +14,5 @@ This initial version is not refined in terms of user interaction, but does the t
 There is only one python file: **SpaceTimeGlobe.py**, which will run and present the graphics (using _python3_). Events are entered directly in the program near the end where the '_events = ..._' statement is located. The **mouse** is used to drag the whole scenario around and change the reference frame. The **keys 1-3** may be used to change directly to the perspective of events 1-3. The **' key** may be used to toggle on/off the grid (mesh). The **; key** toggles on/off the simultaneity lines. The **. key** toggles on/off the proper time lines.
 
 That's it for now. The default scenario shows a variant of the **Twin Paradox**.
+
+![Twin Paradox](https://github.com/kenlarsen/space-time-globe/blob/master/twin-paradox.png)
