@@ -1,5 +1,5 @@
 # Design Overview
-This is a short python 3 program written to aid my son in comprehension of special relativity as well as programming in python (my son has just completed year 3 of a double degree physics and math).
+This is a short python 3 program written to aid my son in comprehension of special relativity as well as programming in python (my son has just completed year 3 of a double degree in physics and math).
 
 The general idea is to draw a space-time globe like the one on [minutephysics](https://www.youtube.com/watch?v=Rh0pYtQG5wI). A space-time diagram with a small number of space-time events, that may be 'dragged' into different reference frames. That is, the globe can be 'rotated' to the a view from the perspective of any event. The program uses the mouse to drag, and has shortcut keys for events 1-3 reference frames.
 
