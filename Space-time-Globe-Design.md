@@ -34,7 +34,7 @@ The body of the script at the end is used to define the events and perform the a
 
 ## Notes
 * This program is glitchy when it comes to _matplotlib_'s standard zoom and pan functionality. I haven't looked into this yet.
-* Some parts are not entirely _python_'istic, and have actual loops :-) This is only my second python program so bear with me.
+* Some parts are not entirely _pythonic_, and have actual loops :-) This is only my second python program so bear with me.
 * For more info on space-time and the associated formulas you can start with this [space-time wiki](https://en.wikipedia.org/wiki/Spacetime).
 
 
